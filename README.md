@@ -1,1 +1,0 @@
-# MM_Decimation_wiki
