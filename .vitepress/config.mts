@@ -2,9 +2,9 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-    base: '/MM_tool_Collider_wiki/',
-    title: "MM_tool_Collider",
-    description: "Maya Collider Creation Tool Documentation",
+    base: '/MM_Decimation_wiki/',
+    title: "MM_Decimation",
+    description: "MM_Decimation Documentation",
     lang: 'ja-JP',
     appearance: 'dark',
     themeConfig: {
@@ -25,7 +25,7 @@ export default defineConfig({
         ],
 
         socialLinks: [
-            { icon: 'github', link: 'https://github.com/KuroSiro0112/MM_tool_Collider' }
+            { icon: 'github', link: 'https://github.com/KuroSiro0112/MM_Decimation' }
         ]
     }
 })
